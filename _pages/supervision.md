@@ -5,7 +5,7 @@ permalink: /supervision/
 author_profile: true
 ---
 
-Over the years I have had the pleasure of supervising a number of student projects. 
+Over the years I have had the pleasure of supervising a number of students. 
 At present I have limited capacity to take on new research supervision. 
 However interested students should feel welcome to be in touch to discuss opportunities.
 
@@ -14,8 +14,9 @@ However interested students should feel welcome to be in touch to discuss opport
 * D Primaskun (2024-)
 
 **Postgraduate (MSc)**
-* E Xu (2025-)
-* Z Cheng (2025-)
+* E Xu (2026) _Linear Programming Approach to the Graph Square Problem_
+* Z Cheng (2026) _On the construction and applications of
+oriented graphs with property Pij_
 
 **Undergraduate**
 * B Fok (2025), Gamma-Switch Ramsey Numbers, Science Research Project (SCIE30001)
