@@ -19,7 +19,7 @@ However interested students should feel welcome to be in touch to discuss opport
 oriented graphs with property Pij_
 
 **Undergraduate**
-* E Hobbs (2027) _Oriented Squares of Trees, Paths and Cycles_
+* E Hobbs (2027) _Oriented Squares of Trees, Paths and Cycles_, Vacation Scholarship
 * B Fok (2025), _Gamma-Switch Ramsey Numbers_, Science Research Project (SCIE30001)
 * E Mills (2024), _Colourings of Oriented Abelian Cayley Graphs_, Vacation Scholarship
 * A Wakefield (2023), _Arc Reverse Critical Oriented Cliques_, Vacation Scholarship
